@@ -48,6 +48,6 @@ The main application interface will now open.  The filename boxes will initially
 
 11. The IDLE status eventually turns to a CYAN colored "FINISH".  Hit stop to return to IDLE status.
 
-<img width="735" height="693" alt="image" src="https://github.com/user-attachments/assets/880ea96d-8fc8-4b2d-a761-8ec73485a2df" />
+<img width="744" height="693" alt="image" src="https://github.com/user-attachments/assets/bbbc3e3c-55d6-4f1f-8826-1ae0f2246805" />
 
 12. Open a terminal program such as HyperTerm or puTTY on the same com port used for flashing the CPU.  Set baud to 115200.  You should see debug and status text from the CPU.
