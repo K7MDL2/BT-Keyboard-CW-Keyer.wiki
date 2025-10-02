@@ -10,9 +10,13 @@ Using the tool is pretty simple for our needs.  In the repository I have firmwar
 
 Assuming you have compatible hardware, lets flash the firmware onto it.
 
+1. Download the folder file containing the precompiled firmware files for your hardware. The folder name is self-describing, I will refer to these as the firmware folder.  The filenames within each firmware folder are normally identical.  The firmware folders are located here:  https://github.com/K7MDL2/BT-Keyboard-CW-Keyer/tree/main/precompiled_images
+
+There is a readme file with the filenames and offset numbers to enter into the tool for 3 files that get downloaded to the CPU. The above application image shows the 3 files.  
+
 Below are Flash Download Tool screen shots from my system.   
 
-1. Unzip the flash tool and run flash_download_tool_3.9.5.exe (or newer version possibly).   It will raise a small dialog box with 3 choices.
+2. Unzip the flash tool and run flash_download_tool_3.9.5.exe (or newer version possibly).   It will raise a small dialog box with 3 choices.
 
 <img width="221" height="213" alt="image" src="https://github.com/user-attachments/assets/8e8d0f5d-7f44-4564-a328-bd8a8e436861" />
 
@@ -23,10 +27,6 @@ Below are Flash Download Tool screen shots from my system.
 The main application interface will now open.  The filename boxes will initially be blank. Here I have entered the filenames described in steps below along with memory location data called offsets.
 
 <img width="767" height="693" alt="image" src="https://github.com/user-attachments/assets/18e88177-3dd7-4954-ad0a-b3aace8019a7" />
-
-2. Download the folder file containing the precompiled firmware files for your hardware. The folder name is self-describing, I will refer to these as the firmware folder.  The filenames within each firmware folder are normally identical.  The firmware folders are located here:  https://github.com/K7MDL2/BT-Keyboard-CW-Keyer/tree/main/precompiled_images
-
-There is a readme file with the filenames and offset numbers to enter into the tool for 3 files that get downloaded to the CPU. The above application image shows the 3 files.  
 
 3. Configure the Bootloader file: Click the 3 dots on the 1st line to navigate to your firmware folder and select the bootloader.bin file then enter the offset (the right column) number noted in the Readme file. These could change with board model.
 
