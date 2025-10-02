@@ -26,7 +26,7 @@ Below are Flash Download Tool screen shots from my system.
 
 The main application interface will now open.  The filename boxes will initially be blank. Here I have entered the filenames described in steps below along with memory location data called offsets.
 
-<img width="767" height="693" alt="image" src="https://github.com/user-attachments/assets/18e88177-3dd7-4954-ad0a-b3aace8019a7" />
+<img width="744" height="693" alt="image" src="https://github.com/user-attachments/assets/abf4033e-3172-4965-a925-65ee350719fa" />
 
 3. Configure the Bootloader file: Click the 3 dots on the 1st line to navigate to your firmware folder and select the bootloader.bin file then enter the offset (the right column) number noted in the Readme file. These could change with board model.
 
