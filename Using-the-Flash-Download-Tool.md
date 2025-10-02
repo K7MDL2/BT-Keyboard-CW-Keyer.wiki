@@ -1,3 +1,5 @@
+EDITING NOTE:  This was written for ESP32-S3, I am modifying it for ESP32-WROOM-32 using in this project.  There may be some details that need updating.
+
 If you are not into software development, do not fear!
 
 You do not need to install the esp-idf development environment to flash the latest firmware onto your CPU module.  Espressif has a firmware flashing tool that runs on Windows.  The link below explains how to use the tool and has the link to download the tool.  The zip file sets off a false positive on virus scan.  The .exe file inside the zip is signed and checks out fine, this is a documented issue.
@@ -23,7 +25,7 @@ Below are Flash Download Tool screen shots from my system.
 
 ![{C2A8B7A7-4AED-4D3F-91AB-F45B9C0D990F}](https://github.com/user-attachments/assets/4be8dc33-943a-4eb8-a70c-bde707ecc41b)
 
-1. Choose Chip Type = ESP32-S3
+1. Choose Chip Type = ESP32
 2. WorkMode = Develop
 3. LoadMode = UART
 
@@ -31,13 +33,13 @@ The main application interface will now open.  The filename boxes will initially
 
 ![image](https://github.com/user-attachments/assets/ac806607-01e8-4fe2-af3a-e75f1196376e)
 
-2. Download the folder file containing the precompiled firmware files for your hardware. The folder name is self-describing, I will refer to these as the firmware folder.  The filenames within each firmware folder are normally identical.  The firmware folders are located here:  https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/Precompiled_Builds
+2. Download the folder file containing the precompiled firmware files for your hardware. The folder name is self-describing, I will refer to these as the firmware folder.  The filenames within each firmware folder are normally identical.  The firmware folders are located here:  https://github.com/K7MDL2/BT-Keyboard-CW-Keyer/tree/main/precompiled_images
 
 There is a readme file with the filenames and offset numbers to enter into the tool for 3 files that get downloaded to the CPU. The above application image shows the 3 files.  
 
 3. Configure the Bootloader file: Click the 3 dots on the 1st line to navigate to your firmware folder and select the bootloader.bin file then enter the offset (the right column) number noted in the Readme file. These could change with board model.
 
-4. Configure the Application file: Click the 3 dots on the 2nd line to navigate to your firmware folder and select the IC905_ESP32-S3_PTT_Breakout.bin file then enter the offset number noted in the Readme file.  The name in the firmware folder and associated Readme may be different than what I showed above.
+4. Configure the Application file: Click the 3 dots on the 2nd line to navigate to your firmware folder and select the BT-Keyboard-CW-Keyer.bin file then enter the offset number noted in the Readme file.  The name in the firmware folder and associated Readme may be different than what I showed above.
 
 5. Configure the Partition Table CSV file: Click the 3 dots on the 3rd line to navigate to your firmware folder and select the partition-table.bin file then enter the offset number noted in the Readme file.  The name in the firmware folder and associated Readme may be different than mine above. 
 
