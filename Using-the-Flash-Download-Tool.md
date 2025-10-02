@@ -44,6 +44,8 @@ The main application interface will now open.  The filename boxes will initially
 
 10. A green progress bar updates until it is done in about 60 seconds.
 
+<img width="744" height="693" alt="image" src="https://github.com/user-attachments/assets/2df6ca9b-249b-4bfc-b260-743f56d32694" />
+
 11. The IDLE status eventually turns to a CYAN colored "FINISH".  Hit stop to return to IDLE status.
 
 <img width="735" height="693" alt="image" src="https://github.com/user-attachments/assets/880ea96d-8fc8-4b2d-a761-8ec73485a2df" />
