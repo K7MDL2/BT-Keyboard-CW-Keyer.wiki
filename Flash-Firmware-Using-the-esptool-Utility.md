@@ -36,9 +36,8 @@ Run these 3 commands (substituting your COM port number) to upload your firmware
 
 The offset numbers starting with 0x are found in the "Flash_Tool_Readme.txt" file.
 
-You should see the tool output info like this:
+You should see the tool outputs for all 3 files as shown here:
 
-<img width="947" height="523" alt="image" src="https://github.com/user-attachments/assets/407346e2-9168-4c1e-823b-ee01f199d46a" />
-
+<img width="1032" height="765" alt="image" src="https://github.com/user-attachments/assets/ec206d08-f659-436a-b224-ec8a1be4c64a" />
 
 ``
