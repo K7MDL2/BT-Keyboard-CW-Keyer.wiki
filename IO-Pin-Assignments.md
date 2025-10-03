@@ -1,7 +1,7 @@
 These are the pin assignments in the code.
 
     int pin = 2 ;                  // blink the LED for now...
-    int tpin = 25;                 // tone pin - hook to a piezo buzzer
+    int tpin = 25;                 // tone pin - hook to a piezo buzzer - use a 47ohm resistor in series if using a speaker
     int spin = 26;                 // speed sense switch (not used for now)
 
 tpin is a PWM pin at 3.3VDC.  I hooked it directly to a piezo buzzer.
