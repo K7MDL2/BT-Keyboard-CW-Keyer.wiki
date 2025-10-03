@@ -20,13 +20,21 @@ Determine what COM port your CPU is on by looking at Device Manager Ports sectio
 
 <img width="335" height="534" alt="image" src="https://github.com/user-attachments/assets/251d14c0-b436-4504-b02b-03ec25d16c98" />
 
-Run these 3 commands (substituting your COM port number):
+You can check your connection to your CPU with this:
+
+    esptool -p COM9 flash-id
+
+I get this response on COM9:
+
+<img width="867" height="295" alt="image" src="https://github.com/user-attachments/assets/e1bbd6c6-bc9c-4e6d-8fdb-11f1c9d15448" />
+
+Run these 3 commands (substituting your COM port number) to upload your firmware:
 
     esptool -p COM9 write-flash 0x1000 bootloader.bin
     esptool -p COM9 write-flash 0x20000 bt-keyboard-cw-keyer.bin
     esptool -p COM9 write-flash 0x9000 partition-table.bin
 
-The offset number starting with 0x are found in the "Flash_Tool_Readme.txt" file.
+The offset numbers starting with 0x are found in the "Flash_Tool_Readme.txt" file.
 
 You should see the tool output info like this:
 
