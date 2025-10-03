@@ -36,7 +36,7 @@ The main application interface will now open.  The filename boxes will initially
 
 6. The radio buttons for SPI Speed should be default at 40MHz.  SPI Mode should be default with DIO.  The DoNotChgBin box is checked.
 
-7. Plug a USB cable into your PC and the CPU UART, often labeled COM on the CPU silkscreen.  Find the COM port number Windows assigned in Device Manager.  Now select that COM port in the pick list in the lower right corner.  If using a single USB port device then press and hold for several seconds the reset/boot mode button, to put it into programming mode.  For the M5AtomS3 there is a button on the side you press for at least 3 seconds.  If there was something visible on the display before, it should be blank now in programming mode.
+7. Plug a USB cable into your PC and the CPU UART, often labeled COM on the CPU silkscreen.  Find the COM port number Windows assigned in Device Manager.  Now select that COM port in the pick list in the lower right corner.  If using a single USB port device then press and hold for several seconds the reset/boot mode button, to put it into programming mode.  
 
 8. Set Baud Rate to 115200 Baud.
 
